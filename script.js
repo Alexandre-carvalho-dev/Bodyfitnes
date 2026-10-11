@@ -39,7 +39,7 @@ let email=document.querySelector('.email').value
 let data=document.querySelector('.data').value
 
 if(nome==='' || email==='' || data==='') {
-    alert('campos vazios')
+    alert('campos vazios sem nada')
 }
 else{
 
